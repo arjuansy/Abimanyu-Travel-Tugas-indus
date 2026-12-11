@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pesan Travel Mobil Online · Abimanyu's Travel System</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/passenger.css">
+</head>
+<body data-page="index">
+<header id="site-header"></header>
+<section class="hero">
+<div class="container hero-wrap">
+<h1>Pesan travel mobil dengan mudah, tanpa chat dan telepon.</h1>
+<p>Pilih rute, jadwal, kendaraan, dan driver yang masih punya kuota perjalanan. Bayar online, e-ticket langsung di tangan.</p>
+<div class="search-card"><form id="search-form" novalidate>
+<div id="form-error" class="form-error hidden" role="alert"></div>
+<div class="search-grid">
+<div class="form-group"><label for="origin">Kota asal</label><select id="origin"></select></div>
+<div class="swap-wrap"><button type="button" class="swap-btn" id="swap" aria-label="Tukar asal dan tujuan">⇄</button></div>
+<div class="form-group"><label for="destination">Kota tujuan</label><select id="destination"></select></div>
+<div class="form-group"><label for="date">Tanggal berangkat</label><input type="date" id="date"></div>
+<div class="form-group"><label for="pax">Penumpang</label><input type="number" id="pax" min="1" max="8" value="1"></div>
+<button type="submit" class="btn btn-primary">Cari Travel</button>
+</div>
+</form></div>
+</div>
+</section>
+<main class="container">
+<section class="section" style="padding-top:72px">
+<div class="section-head"><h2>Cara kerja layanan kami</h2><p>Empat langkah singkat dari cari jadwal sampai berangkat.</p></div>
+<div class="grid grid-4">
+<div class="card"><div class="feature-icon">1</div><h3>Pilih rute &amp; jadwal</h3><p class="muted mb-0">Cari asal, tujuan, tanggal, dan jumlah penumpang.</p></div>
+<div class="card"><div class="feature-icon">2</div><h3>Pilih kendaraan &amp; driver</h3><p class="muted mb-0">Lihat tipe, fasilitas, dan sisa kuota perjalanan driver.</p></div>
+<div class="card"><div class="feature-icon">3</div><h3>Isi data &amp; pilih kursi</h3><p class="muted mb-0">Tentukan kursi favorit langsung dari denah.</p></div>
+<div class="card"><div class="feature-icon">4</div><h3>Bayar &amp; terima e-ticket</h3><p class="muted mb-0">Transfer bank, QRIS, atau e-wallet.</p></div>
+</div>
+</section>
+<section class="section">
+<div class="section-head"><h2>Rute populer</h2><p>Klik rute untuk langsung melihat jadwal hari ini.</p></div>
+<div class="grid grid-3" id="popular-routes"></div>
+</section>
+<section class="section">
+<div class="section-head"><h2>Kenapa Abimanyu's Travel</h2></div>
+<div class="grid grid-3">
+<div class="card soft"><h3>Driver tidak kelelahan</h3><p class="muted mb-0">Setiap driver punya batas perjalanan per minggu. Driver yang kuotanya penuh tidak bisa dipilih, jadi perjalanan lebih aman.</p></div>
+<div class="card soft"><h3>Harga dan kursi transparan</h3><p class="muted mb-0">Harga per kursi terlihat sejak awal dan denah kursi menunjukkan yang masih kosong.</p></div>
+<div class="card soft"><h3>Semua dalam satu tempat</h3><p class="muted mb-0">Dari pencarian sampai e-ticket, riwayat booking bisa dilihat kapan saja.</p></div>
+</div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/driver-quota.js"></script>
+<script src="js/booking.js"></script>
+<script src="js/payment.js"></script>
+<script src="js/ticket.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daftar Akun · Abimanyu's Travel System</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/passenger.css">
+</head>
+<body data-page="register">
+<header id="site-header"></header>
+<main class="container page"><div class="auth-wrap"><div class="card">
+<h1 class="page-title">Buat akun</h1><p class="page-sub">Daftar gratis untuk mulai memesan.</p>
+<div id="form-error" class="form-error hidden" role="alert"></div>
+<form id="register-form" novalidate>
+<div class="form-group"><label for="name">Nama lengkap</label><input type="text" id="name" autocomplete="name"></div>
+<div class="form-group"><label for="email">Email</label><input type="email" id="email" autocomplete="email"></div>
+<div class="form-group"><label for="phone">Nomor telepon</label><input type="tel" id="phone" placeholder="081234567890" autocomplete="tel"></div>
+<div class="form-group"><label for="password">Password</label><input type="password" id="password" autocomplete="new-password"><div class="hint">Minimal 6 karakter.</div></div>
+<div class="form-group"><label for="confirm">Konfirmasi password</label><input type="password" id="confirm" autocomplete="new-password"></div>
+<button class="btn btn-primary btn-block" type="submit">Daftar</button>
+</form>
+<p class="center mt-2 mb-0">Sudah punya akun? <a href="login.html">Masuk</a></p>
+</div></div></main>
+<footer id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/driver-quota.js"></script>
+<script src="js/booking.js"></script>
+<script src="js/payment.js"></script>
+<script src="js/ticket.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
